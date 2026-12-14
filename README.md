@@ -7,7 +7,7 @@
 
 <p align="left"> <a href="https://twitter.com/ratbin_khan" target="blank"><img src="https://img.shields.io/twitter/follow/ratbin_khan?logo=twitter&style=for-the-badge" alt="ratbin_khan" /></a> </p>
 
-- 🌱 I’m currently learning **Solidworks,Matlab,Python,Arduino**
+- 🌱 I’m currently learning **Solidworks,Matlab,Python,Arduino,ESP32,Wolfram Mathematica**
 
 - 💬 Ask me about **Gaming,Movies**
 
